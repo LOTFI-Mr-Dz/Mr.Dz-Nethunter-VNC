@@ -120,6 +120,6 @@ Rather than crowding the remote desktop with permanent toolbars or opaque menus,
 ## Developer & Links
 
 * **Developer:** LOTFI Mr. Dz
-* **Version:** 1.4
+* **Version:** 1.5
 * **Email:** `lotfidz0400@gmail.com` 
 * **GitHub:** `https://github.com/LOTFI-Mr-Dz`
